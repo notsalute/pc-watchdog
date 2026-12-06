@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{9E0CD87D-3CEA-4F5B-A576-69F9B055EAD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui">
+      <UniqueIdentifier>{2C111D67-1D71-4DEF-80B3-0E9B2F3C0283}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{7775B8D1-4458-4AAA-827B-AE7A1E90695C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Cargo.toml" />
+    <None Include="build.rs" />
+    <None Include="README.md" />
+    <None Include="rustfmt.toml" />
+    <None Include=".gitignore" />
+    <None Include="src\gdiplus.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\history.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\lag.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\main.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\monitor.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\settings.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\startup.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\ui.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\util.rs">
+      <Filter>src</Filter>
+    </None>
+    <None Include="src\ui\actions.rs">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\frame.rs">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\pages.rs">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\theme.rs">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="src\ui\tray.rs">
+      <Filter>src\ui</Filter>
+    </None>
+    <None Include="assets\watchdog.ico">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="assets\watchdog.manifest">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="assets\watchdog.rc">
+      <Filter>assets</Filter>
+    </None>
+  </ItemGroup>
+</Project>

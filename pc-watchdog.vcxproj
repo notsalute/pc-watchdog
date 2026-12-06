@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{B22C2FD1-3063-4D45-8426-3EC3B0C0C983}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>pc-watchdog</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup Condition="'$(Configuration)'=='Debug'">
+    <CargoArgs></CargoArgs>
+    <CargoProfile>debug</CargoProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+    <CargoArgs>--release</CargoArgs>
+    <CargoProfile>release</CargoProfile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OutDir>$(ProjectDir)target\$(CargoProfile)\</OutDir>
+    <IntDir>$(ProjectDir)target\vs\$(Configuration)\</IntDir>
+    <NMakeBuildCommandLine>cargo build $(CargoArgs)</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>cargo clean &amp;&amp; cargo build $(CargoArgs)</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>cargo clean</NMakeCleanCommandLine>
+    <NMakeOutput>$(OutDir)watchdog.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="Cargo.toml" />
+    <None Include="build.rs" />
+    <None Include="README.md" />
+    <None Include="rustfmt.toml" />
+    <None Include=".gitignore" />
+    <None Include="src\gdiplus.rs" />
+    <None Include="src\history.rs" />
+    <None Include="src\lag.rs" />
+    <None Include="src\main.rs" />
+    <None Include="src\monitor.rs" />
+    <None Include="src\settings.rs" />
+    <None Include="src\startup.rs" />
+    <None Include="src\ui.rs" />
+    <None Include="src\util.rs" />
+    <None Include="src\ui\actions.rs" />
+    <None Include="src\ui\frame.rs" />
+    <None Include="src\ui\pages.rs" />
+    <None Include="src\ui\theme.rs" />
+    <None Include="src\ui\tray.rs" />
+    <None Include="assets\watchdog.ico" />
+    <None Include="assets\watchdog.manifest" />
+    <None Include="assets\watchdog.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
